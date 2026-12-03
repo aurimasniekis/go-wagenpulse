@@ -5,6 +5,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- Web dev tooling: `cross-spawn` is updated to 7.1.2 (GHSA-ghv9-86vm-4v8m) and the `minimatch` 10.x used by eslint and
+  typescript-eslint is overridden to 11.0.10 (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4). Both were development-only
+  dependencies and are not part of the shipped build.
+
 ### Changed
 
 - Updated Go module dependencies to their latest patch and minor releases, among them
