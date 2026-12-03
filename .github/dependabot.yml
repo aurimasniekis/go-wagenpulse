@@ -13,6 +13,11 @@ updates:
     groups:
       go:
         update-types: [minor, patch]
+    ignore:
+      # modernc/sqlite pins modernc/libc to v1.80.1, and goose v3.30 needs libc v1.80.2, so goose stays at v3.29
+      # until modernc/sqlite pins a libc of at least v1.80.2. Remove this ignore once it does.
+      - dependency-name: github.com/pressly/goose/v3
+        versions: [">= 3.30.0"]
 
   - package-ecosystem: npm
     directories: ["/web"]
