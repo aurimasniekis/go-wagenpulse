@@ -11,6 +11,16 @@ All notable changes to this project are documented here. The format follows
   typescript-eslint is overridden to 11.0.10 (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4). Both were development-only
   dependencies and are not part of the shipped build.
 
+### Changed
+
+- Updated Go module dependencies to their latest patch and minor releases, among them
+  `github.com/go-jose/go-jose/v4` from v4.1.6 to v4.1.9 and `github.com/nats-io/nats-server/v2` from v2.15.1 to
+  v2.15.3 (patch releases), `github.com/nats-io/nats.go` to v1.56.0, `github.com/nats-io/jwt/v2` to v2.8.3,
+  `github.com/nats-io/nkeys` to v0.4.17, `github.com/danielgtaylor/huma/v2` to v2.41.0, `modernc.org/sqlite` to
+  v1.62.0, and the `golang.org/x` modules `crypto`, `oauth2`, `sync` and `text` to their newer minor releases.
+  `github.com/pressly/goose/v3` stays at v3.29.0: its newer release needs a `modernc.org/libc` that
+  `modernc.org/sqlite` does not pin yet.
+
 ## [0.1.4] - 2026-11-20
 
 ### Fixed
