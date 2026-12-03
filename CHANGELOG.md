@@ -5,11 +5,7 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-### Security
-
-- Web dev tooling: `cross-spawn` is updated to 7.1.2 (GHSA-ghv9-86vm-4v8m) and the `minimatch` 10.x used by eslint and
-  typescript-eslint is overridden to 11.0.10 (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4). Both were development-only
-  dependencies and are not part of the shipped build.
+## [0.1.5] - 2026-12-03
 
 ### Changed
 
@@ -20,6 +16,12 @@ All notable changes to this project are documented here. The format follows
   v1.62.0, and the `golang.org/x` modules `crypto`, `oauth2`, `sync` and `text` to their newer minor releases.
   `github.com/pressly/goose/v3` stays at v3.29.0: its newer release needs a `modernc.org/libc` that
   `modernc.org/sqlite` does not pin yet.
+
+### Security
+
+- Web dev tooling: `cross-spawn` is updated to 7.1.2 (GHSA-ghv9-86vm-4v8m) and the `minimatch` 10.x used by eslint and
+  typescript-eslint is overridden to 11.0.10 (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4). Both were development-only
+  dependencies and are not part of the shipped build.
 
 ## [0.1.4] - 2026-11-20
 
@@ -144,7 +146,8 @@ All notable changes to this project are documented here. The format follows
 - Built with Go 1.27.4, which fixes GO-2026-6859 (an HTTP/1 server crash caused by a `MaxBytesReader` header race in
   `net/http`). The container's build image is updated to match.
 
-[Unreleased]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.1...v0.1.2
