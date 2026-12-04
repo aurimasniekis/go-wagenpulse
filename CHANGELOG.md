@@ -5,6 +5,19 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-04
+
+### Changed
+
+- `modernc.org/sqlite` is updated from v1.62.0 to v1.63.0. Connections are now opened without SQLite's per-connection
+  mutex, which makes reading rows faster, and a zero-length BLOB now reads as an empty value instead of NULL. WagenPulse
+  never shares a connection between goroutines and treats empty and missing values the same, so its behaviour does not
+  change. `github.com/pressly/goose/v3` stays at v3.29.0 for the same reason as in 0.1.5.
+- The web interface's dependencies are updated to their latest minor and patch releases, among them TanStack Query,
+  Router, Form and Store, `@tabler/icons-react` 3.53.0, `dayjs` 1.11.23, Vite 8.4, Vitest 5.1, Playwright 1.65, ESLint
+  10.15, typescript-eslint 8.74 and Prettier 3.10.
+- The release workflow uses `anchore/sbom-action` v0.24.4 to generate the SBOMs.
+
 ## [0.1.5] - 2026-12-03
 
 ### Changed
@@ -146,7 +159,8 @@ All notable changes to this project are documented here. The format follows
 - Built with Go 1.27.4, which fixes GO-2026-6859 (an HTTP/1 server crash caused by a `MaxBytesReader` header race in
   `net/http`). The container's build image is updated to match.
 
-[Unreleased]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.5...HEAD
+[Unreleased]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.6...HEAD
+[0.1.6]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/aurimasniekis/go-wagenpulse/compare/v0.1.2...v0.1.3
